@@ -1,3 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","3698","test_ConfirmPopUpAccept","Test","2026-08-27","passed","2026-08-27","TestConfirmPopUpAccept","test_ConfirmPopUpAccept","",""
-"","3530","test_ConfirmPopUpCancel","Test","2026-08-27","passed","2026-08-27","TestConfirmPopUpCancel","test_ConfirmPopUpCancel","",""
+"","3574","test_ConfirmPopUpAccept","Test","2026-11-10","passed","2026-11-10","TestConfirmPopUpAccept","test_ConfirmPopUpAccept","",""
+"","4","test_Prueba","Test","2026-11-10","failed","2026-11-10","TestPrueba","test_Prueba","",""
+"","1862","test_ConfirmPopUpCancel","Test","2026-11-10","broken","2026-11-10","TestConfirmPopUpCancel","test_ConfirmPopUpCancel","",""

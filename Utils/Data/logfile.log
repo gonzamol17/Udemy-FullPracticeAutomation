@@ -1,3 +1,17 @@
 2026-09-08 11:24:40,110 :INFO : test_ConfirmPopUpAccept :Estoy Seleccionando el botón de Select Pop Up
 2026-09-08 11:24:40,194 :INFO : test_ConfirmPopUpAccept :Ya acabo de seleccionar el botón Confirm Pop up
 2026-09-08 11:24:40,227 :INFO : test_ConfirmPopUpAccept :Pude confirmar que el pop up muestra Ok
+2026-11-06 16:15:10,909 :INFO : test_ConfirmPopUpAccept :Estoy Seleccionando el botón de Select Pop Up
+2026-11-06 16:15:10,982 :INFO : test_ConfirmPopUpAccept :Ya acabo de seleccionar el botón Confirm Pop up
+2026-11-06 16:15:11,017 :INFO : test_ConfirmPopUpAccept :Pude confirmar que el pop up muestra Ok
+2026-11-06 16:15:21,578 :INFO : test_ConfirmPopUpCancel :Seleccion también el botón Pop up
+2026-11-06 16:15:21,659 :INFO : test_ConfirmPopUpCancel :Pude confirmar que el pop up muestra Cancel
+2026-11-10 17:05:32,423 :INFO : test_ConfirmPopUpAccept :Estoy Seleccionando el botón de Select Pop Up
+2026-11-10 17:05:32,483 :INFO : test_ConfirmPopUpAccept :Ya acabo de seleccionar el botón Confirm Pop up
+2026-11-10 17:05:32,526 :INFO : test_ConfirmPopUpAccept :Pude confirmar que el pop up muestra Ok
+2026-11-10 17:05:42,707 :INFO : test_ConfirmPopUpCancel :Seleccion también el botón Pop up
+2026-11-10 17:05:42,792 :INFO : test_ConfirmPopUpCancel :Pude confirmar que el pop up muestra Cancel
+2026-11-10 17:06:29,008 :INFO : test_ConfirmPopUpAccept :Estoy Seleccionando el botón de Select Pop Up
+2026-11-10 17:06:29,076 :INFO : test_ConfirmPopUpAccept :Ya acabo de seleccionar el botón Confirm Pop up
+2026-11-10 17:06:29,110 :INFO : test_ConfirmPopUpAccept :Pude confirmar que el pop up muestra Ok
+2026-11-10 17:06:39,435 :INFO : test_ConfirmPopUpCancel :Seleccion también el botón Pop up

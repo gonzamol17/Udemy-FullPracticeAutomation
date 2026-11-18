@@ -1,0 +1,1 @@
+[32mINFO    [0m test_ConfirmPopUpCancel:test_ConfirmPopUpCancel.py:16 Seleccion también el botón Pop up
