@@ -1,3 +1,0 @@
-[32mINFO    [0m test_ConfirmPopUpAccept:test_ConfirmPopUpAccept.py:16 Estoy Seleccionando el botón de Select Pop Up
-[32mINFO    [0m test_ConfirmPopUpAccept:test_ConfirmPopUpAccept.py:19 Ya acabo de seleccionar el botón Confirm Pop up
-[32mINFO    [0m test_ConfirmPopUpAccept:test_ConfirmPopUpAccept.py:21 Pude confirmar que el pop up muestra Ok

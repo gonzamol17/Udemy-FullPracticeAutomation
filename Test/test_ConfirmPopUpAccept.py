@@ -19,4 +19,5 @@ class TestConfirmPopUpAccept(BaseClass):
         log.info("Ya acabo de seleccionar el botón Confirm Pop up")
         assert pup.returnConfirmAcceptPopUpMsg() == "OK it is!"
         log.info("Pude confirmar que el pop up muestra Ok")
-        time.sleep(3)
+
+

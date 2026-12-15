@@ -8,8 +8,10 @@ from Utils.BaseClass import BaseClass
 class TestPrueba(BaseClass):
     def test_Prueba(self):
         log = self.get_Logger()
+        log.info("Test prueba")
         driver = self.driver
         assert 1 <0
+
 
 
 
